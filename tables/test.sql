@@ -1,8 +1,10 @@
-create or replace table 
-    col1,
-    col2 vachc
-    co3,
-    col4
-    Sdfsfs
-    sdfsdf
-    sdfaf
+create or replace table test (
+    col1 int,
+    col2 varchar,
+    col3 varchar,
+    col4 varchar
+);
+
+
+
+
